@@ -1,0 +1,113 @@
+*{
+  margin: o;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color:  #f3e5d8;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 40px 15px;
+
+}
+.recipe{
+  background-color: white;
+  max-width:650px;
+  margin:auto;
+  padding:30px;
+  border-radius:15px;
+
+}
+.recipe img{
+  width:100%;
+  border-radius:12px
+}
+h1 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: black;
+
+}
+p{
+  line-height:1.6;
+  margin-bottom:15px;
+}
+.peparation{
+  max-width:650px;
+  margin:auto;
+  background-color: white;
+  padding:20px 30px;
+}
+ul,ol{
+  padding-left:25px;
+  line-height:1.8;
+
+}
+li {
+    padding-left: 10px;
+    margin-bottom: 8px;
+}
+.Ingredients {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 20px 30px;
+}
+.Ingredients {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 20px 30px;
+}
+.instructions {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 20px 30px;
+}
+
+.instructions ol li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.instructions b {
+    color: #302d2c;
+}
+
+
+.Nutrition {
+    margin-top: 25px;
+}
+
+.nutri p {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #e4ded8;
+}
+
+.nutri b {
+    color: #854632;
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    .recipe {
+        padding: 20px;
+    }
+
+    .peparation,
+    .Ingredients,
+    .instructions {
+        padding: 20px;
+    }
+
+    .recipe-image {
+        border-radius: 8px;
+    }
+}
